@@ -1,0 +1,34 @@
+[font]
+normal = { family = "Terminus", style = "Regular" }
+
+[window]
+dimensions = { columns = 120, lines = 40 }
+title = "alacritty"
+dynamic_title = false
+
+[colors]
+cursor = { text = "0x0d1117", cursor = "0x58a6ff" }
+
+[colors.primary]
+foreground = "0xc9d1d9"
+background = "0x0d1117"
+
+[colors.normal]
+black = "0x484f58"
+red = "0xec8e2c"
+green = "0x58a6ff"
+yellow = "0xd29922"
+blue = "0x58a6ff"
+magenta = "0xbc8cff"
+cyan = "0x39c5cf"
+white = "0xb1bac4"
+
+[colors.bright]
+black = "0x6e7681"
+red = "0xfdac54"
+green = "0x79c0ff"
+yellow = "0xe3b341"
+blue = "0x79c0ff"
+magenta = "0xd2a8ff"
+cyan = "0x56d4dd"
+white = "0xffffff"

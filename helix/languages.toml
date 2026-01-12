@@ -1,0 +1,26 @@
+[language-server.emmet-lsp]
+command = "emmet-language-server"
+args = ["--stdio"]
+
+[language-server.html-lsp]
+command = "vscode-html-language-server"
+args = ["--stdio"]
+
+[language-server.css-lsp]
+command = "vscode-css-language-server"
+args = ["--stdio"]
+
+[language-server.iwe-lsp]
+command = "iwes"
+
+[[language]]
+name = "html"
+roots = [".git"]
+language-servers = ["html-lsp", "emmet-lsp"]
+formatter = { command = "prettier", args = ["--parser", "html"] }
+
+[[language]]
+name = "css"
+roots = [".git"]
+formatter = { command = "prettier", args = ["--parser", "css"] }
+
